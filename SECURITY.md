@@ -26,6 +26,4 @@ SF
 S
 FS
 FSF
-Sdf
-
-SF
+Sd
