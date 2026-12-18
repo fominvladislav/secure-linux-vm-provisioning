@@ -22,4 +22,3 @@ s
 FSD
 FS
 fd
-SF
